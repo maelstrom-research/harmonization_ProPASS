@@ -52,7 +52,7 @@ intro <- function(){
       "SNAC-K - Swedish National Study of Aging and Care in Kungsholmen",
       "STURDY - Study To Understand Fall Reduction and Vitamin D in You",
       "TsuruLong - Tsuru Longitudinal Study",
-      "TsuruHC- Tsuru Health Checkup",
+      "TsuruHC - Tsuru Health Checkup",
       "WII - Whitehall II"
      )
   
