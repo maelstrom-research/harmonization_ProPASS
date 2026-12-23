@@ -1,6 +1,6 @@
 
 #---- Prepare packages and checks----
-# v2.1 for ProPASS
+# v2.1.1 for ProPASS
 # install required packages
 
 
@@ -27,6 +27,7 @@ intro <- function(){
       "SHR - Survey of health, aging and Retirement in Europe",
       "CLSA - Canadian Longitudinal Study on Aging",
       "MacM3 - McMaster Monitoring My Mobility",
+      "NHATS - National Health and Aging Trends Study",
       "RAINE - The Raine Study",
       "SNAC-K - Swedish National Study of Aging and Care in Kungsholmen",
       "WII - Whitehall II"
